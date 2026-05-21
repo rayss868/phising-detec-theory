@@ -54,15 +54,16 @@ graph TD
     I --> K(7. Page Content Analysis)
     J --> K
     
+    L((8. Decision Engine))
     E --> L
     F --> L
     G --> L
-    K --> L((8. Decision Engine))
+    K --> L
     
     L --> M{Verdict}
-    M -- Safe --> N[✅ Safe JSON]
-    M -- Suspicious --> O[⚠️ Suspicious JSON]
-    M -- Malicious --> P[🚨 Malicious JSON]
+    M -- Safe --> N["✅ Safe JSON"]
+    M -- Suspicious --> O["⚠️ Suspicious JSON"]
+    M -- Malicious --> P["🚨 Malicious JSON"]
     
     style A fill:#f9f,stroke:#333,stroke-width:2px
     style L fill:#ff9,stroke:#333,stroke-width:2px
